@@ -1,6 +1,7 @@
 Offline --> Assignments that we do at home and evaluated at lab  
 Online --> Assignments that we do at lab and evaluated at lab  
 
+
 ***Offline Online Assignment topics***
 
 ```text
